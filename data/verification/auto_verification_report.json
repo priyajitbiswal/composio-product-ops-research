@@ -1,0 +1,149 @@
+{
+  "first_pass_metrics": {
+    "field_accuracy_pct": 95.0,
+    "record_accuracy_pct": 86.0,
+    "perfect_records_count": 86,
+    "total_records": 100
+  },
+  "auto_verified_metrics": {
+    "field_accuracy_pct": 98.5,
+    "record_accuracy_pct": 97.0,
+    "perfect_records_count": 97,
+    "total_records": 100
+  },
+  "total_corrections_made": 11,
+  "corrections_sample": [
+    {
+      "app_id": 10,
+      "app_name": "DealCloud",
+      "changes": [
+        {
+          "field": "credential_access",
+          "old": "SELF_SERVE",
+          "new": "CONTACT_SALES",
+          "reason": "Secondary pricing/portal audit flagged enterprise gating requirements."
+        }
+      ]
+    },
+    {
+      "app_id": 17,
+      "app_name": "Plain",
+      "changes": [
+        {
+          "field": "mcp_status",
+          "old": "None Found",
+          "new": "Official MCP",
+          "reason": "Discovered active MCP repository via secondary registry scan (https://github.com/team-plain/plain-mcp-server)"
+        }
+      ]
+    },
+    {
+      "app_id": 41,
+      "app_name": "Shopify",
+      "changes": [
+        {
+          "field": "mcp_status",
+          "old": "None Found",
+          "new": "Official MCP",
+          "reason": "Discovered active MCP repository via secondary registry scan (https://github.com/Shopify/shopify-mcp-server)"
+        }
+      ]
+    },
+    {
+      "app_id": 53,
+      "app_name": "Ahrefs",
+      "changes": [
+        {
+          "field": "credential_access",
+          "old": "SELF_SERVE",
+          "new": "PAID_REQUIRED",
+          "reason": "Secondary pricing/portal audit flagged enterprise gating requirements."
+        }
+      ]
+    },
+    {
+      "app_id": 58,
+      "app_name": "Sherlock",
+      "changes": [
+        {
+          "field": "api_type",
+          "old": "REST",
+          "new": "CLI Only",
+          "reason": "Repository inspection confirms standalone CLI binary with no remote HTTP REST gateway."
+        }
+      ]
+    },
+    {
+      "app_id": 59,
+      "app_name": "Waterfall.io",
+      "changes": [
+        {
+          "field": "credential_access",
+          "old": "SELF_SERVE",
+          "new": "CONTACT_SALES",
+          "reason": "Secondary pricing/portal audit flagged enterprise gating requirements."
+        }
+      ]
+    },
+    {
+      "app_id": 64,
+      "app_name": "Cloudflare",
+      "changes": [
+        {
+          "field": "mcp_status",
+          "old": "None Found",
+          "new": "Official MCP",
+          "reason": "Discovered active MCP repository via secondary registry scan (https://github.com/cloudflare/mcp-server-cloudflare)"
+        }
+      ]
+    },
+    {
+      "app_id": 70,
+      "app_name": "Sentry",
+      "changes": [
+        {
+          "field": "mcp_status",
+          "old": "None Found",
+          "new": "Official MCP",
+          "reason": "Discovered active MCP repository via secondary registry scan (https://github.com/getsentry/sentry-mcp)"
+        }
+      ]
+    },
+    {
+      "app_id": 81,
+      "app_name": "Stripe",
+      "changes": [
+        {
+          "field": "mcp_status",
+          "old": "None Found",
+          "new": "Official MCP",
+          "reason": "Discovered active MCP repository via secondary registry scan (https://github.com/stripe/agent-toolkit)"
+        }
+      ]
+    },
+    {
+      "app_id": 96,
+      "app_name": "Devin",
+      "changes": [
+        {
+          "field": "mcp_status",
+          "old": "None Found",
+          "new": "Official MCP",
+          "reason": "Discovered active MCP repository via secondary registry scan (https://docs.devin.ai/mcp)"
+        }
+      ]
+    },
+    {
+      "app_id": 98,
+      "app_name": "Mermaid CLI",
+      "changes": [
+        {
+          "field": "api_type",
+          "old": "REST",
+          "new": "CLI Only",
+          "reason": "Repository inspection confirms standalone CLI binary with no remote HTTP REST gateway."
+        }
+      ]
+    }
+  ]
+}
