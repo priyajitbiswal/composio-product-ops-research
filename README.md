@@ -1,4 +1,4 @@
-# 100-App Research Agent & Case Study
+# AI Product Ops — 100-App Research Agent & Case Study
 
 
 > **Autonomous research pipeline and evidence-backed case study investigating 100 enterprise and developer platforms across 10 categories to evaluate auth standards, credential friction, API surface breadth, MCP readiness, and toolkit buildability.**
